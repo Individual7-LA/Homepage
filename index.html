@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Individual7's Portfolio</title>
-  <meta name="description" content="Individual7 is a 17-year-old builder turning salvage and very little money into working electronics, robots and AI projects.">
+  <title>Jackson Cole's Portfolio</title>
+  <meta name="description" content="Jackson Cole is a builder turning salvage and very little money into working electronics, robots and AI projects.">
   <meta name="color-scheme" content="light dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,6 +74,7 @@
       margin: 1.5rem 0 0; padding: 1.25rem 0 0; border-top: 1px solid var(--line);
       list-style: none; font-size: .9375rem;
     }
+    .contact li + li { margin-top: .5rem; }
     .contact a { display: inline-flex; align-items: center; gap: .6rem; font-weight: 500; text-decoration: none; }
     .contact svg { width: 1rem; height: 1rem; fill: currentColor; flex: none; }
     .toc {
@@ -135,19 +136,20 @@
       color: var(--muted); text-align: center;
     }
 
-    .group + .group { margin-top: 1.2rem; }
-    .group h3 { font-size: 1.05rem; margin-bottom: .55rem; }
-    .chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
-    .chips li {
-      padding: .3rem .75rem; background: var(--card); border: 1px solid var(--line);
-      border-radius: 8px; font-family: var(--ui); font-size: .8125rem; font-weight: 600;
+    .actions { display: flex; gap: .5rem; margin-top: 1.1rem; font-family: var(--ui); font-size: .8125rem; font-weight: 600; }
+    .actions a { padding: .35rem .85rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
+    .actions a:hover { border-color: var(--hue); color: var(--hue); }
+    .repos { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+    .repo {
+      display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem; background: var(--card);
+      border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); text-decoration: none; font-family: var(--ui);
     }
-    .chips li:hover { border-color: var(--hue); color: var(--hue); }
-
-    .news { margin: 0; padding: 0; list-style: none; }
-    .news li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); column-gap: 1rem; align-items: baseline; }
-    .news li + li { margin-top: .6rem; }
-    .news .tag { font-family: var(--mono); font-size: .8125rem; font-weight: 500; color: var(--muted); }
+    .repo strong { color: var(--hue); font-size: .95rem; }
+    .repo span { font-size: .8125rem; line-height: 1.5; color: var(--soft); }
+    .repo em { font-style: normal; font-size: .75rem; color: var(--muted); }
+    .repo em::before { content: ""; display: inline-block; width: .6rem; height: .6rem; margin-right: .35rem; border-radius: 50%; background: #e34c26; }
+    .repo:hover { border-color: var(--hue); color: inherit; }
+    .soon { margin-top: 1.2rem; font-family: var(--ui); font-size: .875rem; color: var(--soft); }
 
     .foot {
       display: flex; justify-content: space-between; flex-wrap: wrap; gap: .25rem 2rem;
@@ -169,20 +171,6 @@
       .entry { padding: 1.1rem 1rem; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-    .actions { display: flex; gap: .5rem; margin-top: 1.1rem; font-family: var(--ui); font-size: .8125rem; font-weight: 600; }
-    .actions a { padding: .35rem .85rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
-    .actions a:hover { border-color: var(--hue); color: var(--hue); }
-    .repos { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
-    .repo {
-      display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem; background: var(--card);
-      border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); text-decoration: none; font-family: var(--ui);
-    }
-    .repo strong { color: var(--hue); font-size: .95rem; }
-    .repo span { font-size: .8125rem; line-height: 1.5; color: var(--soft); }
-    .repo em { font-style: normal; font-size: .75rem; color: var(--muted); }
-    .repo em::before { content: ""; display: inline-block; width: .6rem; height: .6rem; margin-right: .35rem; border-radius: 50%; background: #e34c26; }
-    .repo:hover { border-color: var(--hue); color: inherit; }
-    .soon { margin-top: 1.2rem; font-family: var(--ui); font-size: .875rem; color: var(--soft); }
   </style>
 </head>
 <body>
@@ -190,9 +178,9 @@
 
     <aside class="side">
       <div class="who">
-        <div class="portrait" aria-hidden="true">I7</div>
+        <div class="portrait" aria-hidden="true">JC</div>
         <div>
-          <h1>Individual7</h1>
+          <h1>Jackson Cole</h1>
           <p class="role">High school developer &amp; AI researcher</p>
           <p class="affil">AI · Robotics · Scrap electronics · Learning</p>
         </div>
@@ -205,6 +193,9 @@
             GitHub
           </a>
         </li>
+        <li>
+          <a href="https://huggingface.co/individual7-la">Hugging Face</a>
+        </li>
       </ul>
 
       <nav class="toc" aria-label="On this page">
@@ -212,21 +203,11 @@
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
         <a href="#open-source">Open source</a>
-        <a href="#skills">Skills</a>
-        <a href="#income">Income</a>
       </nav>
     </aside>
 
     <main>
       <section id="about" aria-label="About">
-        <p class="bio">
-          That's obviously not my name. I'm using my username because this page gets passed around to a lot of nosy people.
-        </p>
-        <p class="bio">
-          I'm a <strong>17-year-old student</strong> with skills in <strong>electronics, programming and development</strong>.
-          I focus on <strong>salvage</strong>: turning very little money and a lot of trash into projects that actually work
-          (involuntarily).
-        </p>
         <p class="bio">
           My projects focus on making it easier to succeed in any context. I research <strong>local AI on weak hardware</strong>:
           compressing models, getting small models to work like big ones, and AI that can search and verify what it says offline.
@@ -270,16 +251,10 @@
         <article class="entry hue-teal">
           <h3><span class="num">01</span>AgRover3</h3>
           <p class="venue">Robotics · in progress</p>
-          <p class="badges"><span class="badge hot">Funded by Hack Club grants</span></p>
-          <ul>
-            <li>A professional AgRover design.</li>
-            <li>Developing a custom PCB.</li>
-            <li>Developing a plastic and aluminum rover body.</li>
-          </ul>
+          <p class="badges"><span class="badge hot">Funded by Hack Club bought grants</span></p>
+          <p style="margin-top:.75rem">A prototype project that I'm developing into designs for rovers that can work on land without outside help, whether sweeping a porch or hoeing a field by themselves, while staying affordable.</p>
           <div class="figs">
             <figure><img src="Screenshot 2026-11-25 120234.png" alt="2025 AgRover prototype" loading="lazy"><figcaption>2025 AgRover prototype</figcaption></figure>
-            <figure><img src="1000005608.jpg" alt="Scrap parts" loading="lazy"><figcaption>Salvaged components</figcaption></figure>
-            <figure><img src="1000002468.jpg" alt="3D prints" loading="lazy"><figcaption>Cool rover misprint</figcaption></figure>
           </div>
         </article>
 
@@ -288,33 +263,17 @@
           <p class="venue">App · in progress</p>
           <ul>
             <li>An app of clickable pictures. Each one is a tutorial on getting a necessary resource, so you can build up your community's technology just by clicking items in the images.</li>
-            <li>This version uses local and paid AI image generation, because I can't take 700 photos of the thousands of items needed to rebuild a civilization from the ground up.</li>
-            <li>With funding from an aid organization, it could use real photoshoots instead.</li>
           </ul>
           <div class="figs">
             <figure><img src="civil.png" alt="First CivilGuide image" loading="lazy"><figcaption>Preview of the starter selection image</figcaption></figure>
           </div>
         </article>
 
-        <article class="entry hue-coral">
-          <h3><span class="num">03</span>Christmas Website <span style="color:var(--muted)">(unnamed)</span></h3>
-          <p class="venue">Game · for Hack Club Taiyaki</p>
-          <ul>
-            <li>A Club Penguin inspired game with cybersecurity resources, played through minigames.</li>
-            <li>Still in development for Christmas.</li>
-          </ul>
-          <div class="figs">
-            <figure><img src="Penguins.png" alt="The lobby" loading="lazy"><figcaption>The lobby</figcaption></figure>
-            <figure><img src="112.png" alt="The snowball fight area" loading="lazy"><figcaption>Snowball fight area</figcaption></figure>
-          </div>
-        </article>
       </section>
 
       <section id="open-source" class="hue-teal" aria-labelledby="oss-h">
         <h2 id="oss-h">Open source</h2>
         <div class="repos">
-          <a class="repo" href="https://github.com/Individual7-LA/my-portfolio"><strong>my-portfolio</strong><span>Portfolio and info site covering hardware, robotics, web security and game projects.</span><em>HTML</em></a>
-          <a class="repo" href="https://github.com/Individual7-LA/Christmas-website"><strong>Christmas-website</strong><span>A Club Penguin inspired Christmas game with multiplayer lobbies, built in Phaser and Socket.IO.</span><em>HTML</em></a>
           <a class="repo" href="https://github.com/Individual7-LA/AgRover"><strong>AgRover</strong><span>Farm robot prototypes built from salvaged parts, working toward custom PCBs and AI.</span></a>
           <a class="repo" href="https://github.com/Individual7-LA/ZFQ"><strong>ZFQ</strong><span>Quantization format and C engine for LLMs on cheap laptops.</span></a>
           <a class="repo" href="https://github.com/Individual7-LA/Organismic-AI"><strong>Organismic-AI</strong><span>An AI built on instincts, transmitters and a living memory graph.</span></a>
@@ -322,42 +281,8 @@
         <p class="soon"><strong>Coming soon:</strong> Cygni (AI research teams) · Prepper's Buddy (offline Wikipedia AI) · CivilGuide (picture survival tutorials)</p>
       </section>
 
-      <section id="skills" class="hue-violet" aria-labelledby="skills-h">
-        <h2 id="skills-h">Skills</h2>
-        <div class="group">
-          <h3>Software I use</h3>
-          <ul class="chips">
-            <li>VS Code</li><li>KiCad</li><li>Raspberry Pi</li><li>Fusion 360</li><li>Chitubox</li>
-            <li>Burp Suite</li><li>Krita</li><li>GIMP</li><li>Arduino IDE</li>
-          </ul>
-        </div>
-        <div class="group">
-          <h3>Languages</h3>
-          <ul class="chips">
-            <li>Python</li><li>HTML</li><li>JavaScript</li><li>CSS</li><li>Arduino C/C++</li>
-            <li>English (native)</li><li>Mandarin (HSK 1-2)</li>
-          </ul>
-        </div>
-        <div class="group">
-          <h3>Specializations</h3>
-          <ul class="chips">
-            <li>Web hacking</li><li>Hardware design</li><li>Robotics</li><li>AI development &amp; research</li>
-            <li>Pixel art</li><li>Political philosophy</li><li>Investing</li><li>Resin printing</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="income" class="hue-amber" aria-labelledby="income-h">
-        <h2 id="income-h">Income...? <span style="font-size:.9rem;color:var(--muted)">(I'm super broke)</span></h2>
-        <ul class="news">
-          <li><span class="tag">Security</span><span>Bug bounty hunter</span></li>
-          <li><span class="tag">Hack Club</span><span>Program rewards!</span></li>
-          <li><span class="tag">Stocks</span><span>Stock gains (lost 29% on Nvidia)</span></li>
-        </ul>
-      </section>
-
       <footer class="foot">
-        <span>&copy; 2026 Individual7</span>
+        <span>&copy; 2026 Jackson Cole</span>
         <span>Updated December 2026</span>
       </footer>
     </main>
