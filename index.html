@@ -223,10 +223,10 @@
         <article class="entry hue-blue">
           <h3><span class="num">R1</span><a href="https://github.com/Individual7-LA/ZFQ" style="text-decoration:none">ZFQ: Zip-Friendly Quantization</a></h3>
           <p class="venue">Local AI · in progress</p>
-          <p class="badges"><span class="badge hot">Matches llama.cpp's output</span></p>
-          <p style="margin-top:.75rem">A quantization format and C engine for running LLMs on cheap laptops, matching llama.cpp's output in a smaller download.</p>
+          <p class="badges"><span class="badge hot">Fewer errors than ik_llama.cpp at the same size</span></p>
+          <p style="margin-top:.75rem">A quantization format and C engine for running LLMs on cheap laptops. In early tests on a small model, it beats ik_llama.cpp's quality at the same file size and matches llama.cpp's generation speed.</p>
           <div class="figs">
-            <figure><a href="zfq-diagram.png"><img class="diagram" src="zfq-diagram.png" alt="Diagram of how ZFQ works: original weights are quantized to about 4 bits, Huffman-zipped into parallel streams, streamed off the SSD, and run by a C engine that matches llama.cpp's output" loading="lazy"></a><figcaption>How ZFQ works (click for full size)</figcaption></figure>
+            <figure><a href="zfq-diagram.png"><img class="diagram" src="zfq-diagram.png" alt="Diagram of how ZFQ works: original weights are quantized to 3 to 4 bits, Huffman-zipped in groups of 8 rows, streamed off the SSD, and run by a C engine" loading="lazy"></a><figcaption>How ZFQ works (click for full size)</figcaption></figure>
           </div>
           <p class="actions"><a href="https://github.com/Individual7-LA/ZFQ">GitHub</a></p>
         </article>
@@ -248,10 +248,10 @@
         <article class="entry hue-teal">
           <h3><span class="num">01</span>AgRover3</h3>
           <p class="venue">Robotics · in progress</p>
-          <p class="badges"><span class="badge hot">Funded by Hack Club bought grants</span></p>
+          <p class="badges"><span class="badge hot">Funded by Hack Club grants</span></p>
           <p style="margin-top:.75rem">A prototype project that I'm developing into designs for rovers that can work on land without outside help, whether sweeping a porch or hoeing a field by themselves, while staying affordable.</p>
           <div class="figs">
-            <figure><img src="Screenshot 2026-11-25 120234.png" alt="2025 AgRover prototype" loading="lazy"><figcaption>2025 AgRover prototype</figcaption></figure>
+            <figure><img src="agrover-2025.png" alt="2025 AgRover prototype" loading="lazy"><figcaption>2025 AgRover prototype</figcaption></figure>
           </div>
         </article>
 
@@ -275,7 +275,7 @@
           <a class="repo" href="https://github.com/Individual7-LA/ZFQ"><strong>ZFQ</strong><span>Quantization format and C engine for LLMs on cheap laptops.</span></a>
           <a class="repo" href="https://github.com/Individual7-LA/Organismic-AI"><strong>Organismic-AI</strong><span>An AI built on instincts, transmitters and a living memory graph.</span></a>
         </div>
-        <p class="soon"><strong>Coming soon:</strong> Cygni (AI research teams) · Prepper's Buddy (offline Wikipedia AI) · CivilGuide (picture survival tutorials)</p>
+        <p class="soon"><strong>Coming soon:</strong> Cygni (AI research teams) · Prepper's Buddy (offline Wikipedia AI)</p>
       </section>
 
       <footer class="foot">
